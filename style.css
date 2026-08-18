@@ -1,0 +1,128 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, helvetica, sans-serif;
+}
+
+body {
+    background-color:beige;
+    color:maroon;
+}
+
+header {
+    padding: 20px 70px;
+    background-color: white;
+}
+
+header h1 {
+    font-size: 40px;
+}
+header h1 span {
+    color:gold;
+}
+header p {
+    font-size: 20px;
+}
+
+.navbar {
+    background-color: maroon;
+    height: 50px;
+    padding: 15px;
+}
+
+.navbar .container-nav {
+    margin-left: 40px;
+}
+
+.container-nav a {
+    text-transform: capitalize;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 30px;
+    padding: 15px;
+}
+
+.container-nav .aktif {
+    background-color: gold;
+}
+.breaking-news{
+    background-color: gold;
+    height: 50px;
+    padding: 14px;
+}
+.breaking-news p {
+    color: maroon;
+    margin-left: 50px;
+}
+
+.breaking-news p span {
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-right:30px;
+}
+
+.content {
+    margin: 50px;
+}
+
+.content .sidebar {
+    display: inline-block;
+    background-color: maroon;
+    width: 200px;
+    height: 300px;
+    padding: 20px;
+}
+
+.sidebar h3 {
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 20px;
+    color: gold;
+}
+
+.sidebar a {
+    color: gold;
+    text-decoration: none;
+    display: block;
+    text-transform: capitalize;
+    margin-bottom:17px;
+    padding: 5px;
+    border-bottom: 1px solid gold;
+}
+
+article {
+    display: inline-block;
+    vertical-align: top;
+    background-color: beige;
+    padding: 50px;
+    margin-left: 30px;
+    width: 900px;
+}
+
+article h2 {
+    margin-bottom: 10px;
+}
+
+article .info {
+    font-weight: 500;
+    color: gold;
+    margin-bottom: 20px;
+}
+article img {
+    height: 350px;
+    margin-bottom: 20px;
+}
+
+article p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+footer {
+    background-color: maroon;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
